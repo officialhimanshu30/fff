@@ -1,0 +1,6 @@
+{
+  "name": "Snake.io - Multiplayer Slither Arena",
+  "description": "Battle other snakes, eat glowing energy orbs, boost to cut off rivals, and grow to become the biggest snake in the arena in this fast-paced arcade slither game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
